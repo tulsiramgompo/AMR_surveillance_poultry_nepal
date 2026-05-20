@@ -9,8 +9,8 @@ library(ggplot2)
   # Logistic Regression Analysis
  ## -------------------------------------------
 library(readr)
-setwd("C:\\Users\\GOMPOT\\OneDrive - The University of Melbourne\\Documents\\data_tulsi_phd\\selected_data\\meta_data")
-national_wide_ecoli_data<-read_csv("C:\\Users\\GOMPOT\\OneDrive - The University of Melbourne\\Documents\\data_tulsi_phd\\selected_data\\meta_data\\nation_data_mdro_final_hatchery_removed_03_imputation_final_set_2.csv")
+setwd(C:\\Users\\YourName\\Documents\\Projects\\data\\")
+national_wide_ecoli_data<-read_csv("read_csv("C:\\Users\\YourName\\Documents\\Projects\\data\\myfile.csv\\nation_data_mdro_final_hatchery_removed_03_imputation_final_set_2.csv")
 str(national_wide_ecoli_data)
 dim(national_wide_ecoli_data)
 head(national_wide_ecoli_data)
